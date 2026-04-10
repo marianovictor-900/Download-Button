@@ -1,0 +1,56 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body{
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background: #E3F2FD;
+}
+
+.download-btn{
+  position: relative;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  padding: 16px 25px;
+  border-radius: 6px;
+  background: #4A98F7;
+  font-size: 1.5rem;
+  overflow: hidden;
+}
+
+.download-btn span{
+  position: relative;
+  z-index: 2;
+}
+
+.download-btn::after{
+  content: "Preparando download...";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0%;
+  height: 100%;
+  background: #2382f6;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: width 3s linear;
+}
+
+.download-btn:hover::after{
+  width: 100%;
+}
+
+.download-btn:hover span{
+  opacity: 0;
+}
